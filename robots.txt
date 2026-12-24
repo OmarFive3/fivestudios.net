@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fivestudios.net/sitemap.xml
